@@ -5170,3 +5170,15 @@ but meray case may aik issue a rha tha 503 bad gateway.. ab bad gateway ka scene
 
 # IMP baat <br></br>
 aik vpc dusrey vpc say vpc endpoint kay through connect hota ha aur is cheez may kuch concept aws private link ka bhi ha is ko bhi aik dafa dekh lena <br></br>
+
+# Cloud Migration Process <br></br>
+Jb bhi bari companies nay cloud pay shift hona hota ha tou wo proper strategy aur steps kay sath migrate karti hain.. waisey tou migration kay 7 stages hain but 5 components ko zehan may rakhein jin kay ander ye 7 stages cover hotey hain.. <br></br>
+Preperation <br></br>
+Planning <br></br>
+Migrate <br></br>
+Monitor <br></br>
+Optimize <br></br>
+Ab preparation ka kaam kidher ata ha.. letsuppose aik company ha us nay cloud pay migrate karna ha tou saab say pehle dekho kay us organization may monolithic architecture use ho rha ha ya microservices wala.. ager microservices architecture use ho rha ha phir tou ok scene ha.. preperation wala step complete ho gaya but ager monolithic architecture ha tou pehle hum monolitic architecture ko microservices may convert karna parey ga preperation waley step may? and why there's a need to convert monolithhic into microservices? Reason is this is world of containers.. containers are simple and lightweight and multiple applications are managed in the form of pod/containers in kuberenets is liye prefer ye hota ha kay haar microservice aas a separate container work karey aur koi issue aye tou wo as separate container hi easily debugg ho <br></br>
+Phir next thing ati ha planning..planning may hum 2 cheezein decide kartey hain..
+first is..hum actually plan kartey hain kay hum nay migration ka process kitney phases ya kitney steps may complete karna ha..like ma aik example leta hu hamarey pas 200 microservices hain aur hum nay plan kia ha kay hum 10 phases may in services ko migrate karein ge.. ab let suppose in 200 may say 50 services aisi hain jo bojt complex/critical hain tou hum nay plan kia ha kay in complex services ko last phase ya phase8 may migrate karein ge.. phir 20 services aisi hain.. jis pay sari logic/working depend karti hai tou hum nay plan kia ha kay in services ko phase 1 may migrate karein ge...is tarha ki cheezein planning may ati hain.. <br></br>
+Aur secondly, hum decide kartey hain planning may kay hum nay cloud migration ki konsi startegy ko choose karna ha from seven (Rehost, Replatform, Repurchase, Refactor/Rearchitecture, Relocate, Retire, Retain) <br></br>
